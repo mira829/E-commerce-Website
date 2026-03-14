@@ -1,0 +1,13 @@
+<div class="w-[90%] mx-auto">
+  <h2 class="text-center font-medium text-2xl text-green-500">Brands</h2>
+  <div class="flex flex-wrap">
+   @for(brand of brandsList;track $index){
+    <div [routerLink]="['/brandDetails',brand._id]" class="md:w-1/4 w-full p-3">
+        <div class="bg-slate-100 h-full rounded ">
+            <img class="w-[90%] mx-auto pt-2" [src]="brand.image" alt="brand_image">
+            <h4 class="text-center font-medium text-xl">{{brand.name}}</h4>
+        </div>
+     </div>
+    } 
+  </div>
+</div>

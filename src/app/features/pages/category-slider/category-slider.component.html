@@ -1,0 +1,9 @@
+<owl-carousel-o [options]="customOptions">
+    <ng-container *ngFor="let slide of categoryList">
+      <ng-template carouselSlide [id]="slide._id">
+        <img [routerLink]="['/categoryDetails',slide._id]" class="h-[200px]" [src]="slide.image" [alt]="slide.name" [title]="slide.name">
+        <p>{{slide.name}}</p>
+      </ng-template> 
+    </ng-container>
+
+  </owl-carousel-o>

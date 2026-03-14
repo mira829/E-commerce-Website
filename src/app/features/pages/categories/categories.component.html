@@ -1,0 +1,13 @@
+<div class="w-[90%] mx-auto">
+    <h2 class="text-center font-medium text-2xl text-green-500">Categories</h2>
+    <div class="flex flex-wrap">
+     @for(category of categoryList;track $index){
+      <div  [routerLink]="['/categoryDetails',category._id]" class="md:w-1/4 w-full p-3">
+          <div class="bg-slate-100 h-full rounded ">
+              <img class="w-[90%] h-[90%] mx-auto pt-2" [src]="category.image" alt="category_image">
+              <h4 class="text-center font-medium text-xl">{{category.name}}</h4>
+          </div>
+       </div>
+      } 
+    </div>
+  </div>

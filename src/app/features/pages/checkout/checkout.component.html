@@ -1,0 +1,86 @@
+<section class="w-2/4 mx-auto bg-slate-200 rounded-md border shadow p-4 m-2">
+    <h1 class="text-xl font-bold leading-tight tracking-tight text-center text-green-600 md:text-2xl dark:text-white pb-2">
+             Checkout Payment
+    </h1>
+    <!-- @if (errMsg) {
+        <div class="p-4 mb-4 text-sm text-red-800 rounded-lg bg-red-50 dark:bg-gray-800 dark:text-red-400" role="alert">
+           {{errMsg}}
+        </div>
+      }
+      @if (successMsg) {
+        <div class="p-4 mb-4 text-sm text-green-800 rounded-lg bg-green-50 dark:bg-gray-800 dark:text-green-400" role="alert">
+          {{successMsg}}
+        </div>
+      } -->
+    <form action="#" [formGroup]="checkoutForm" (ngSubmit)="checkoutFormSubmit()">
+      <div class="mb-5">
+        <label for="details" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Details:</label>
+        <input formControlName="details" type="text" name="details" id="details" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" required />
+        <!-- @if(checkoutForm.get('details')?.touched){
+          <div class="flex p-4 mb-4 mt-2 text-sm text-red-800 rounded-lg bg-red-50 dark:bg-gray-800 dark:text-red-400" role="alert">
+              <svg class="shrink-0 inline w-4 h-4 me-3 mt-[2px]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5ZM9.5 4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM12 15H8a1 1 0 0 1 0-2h1v-3H8a1 1 0 0 1 0-2h2a1 1 0 0 1 1 1v4h1a1 1 0 0 1 0 2Z"/>
+              </svg>
+              <span class="sr-only">Danger</span>
+              <div>
+                <span class="font-medium">Ensure that these requirements are met:</span>
+                  <ul class="mt-1.5 list-disc list-inside">
+                   @if(checkoutForm.get('details')?.getError('required')){
+                      <li>Details is required</li>
+                   }
+                </ul>
+              </div>
+            </div>
+       } -->
+      </div>
+      <div class="mb-5">
+        <label for="phone" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">Phone Number:</label>
+        <input formControlName="phone" type="tel" name="phone" id="phone" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" required />
+        <!-- @if(checkoutForm.get('phone')?.touched){
+          <div class="flex p-4 mb-4 mt-2 text-sm text-red-800 rounded-lg bg-red-50 dark:bg-gray-800 dark:text-red-400" role="alert">
+              <svg class="shrink-0 inline w-4 h-4 me-3 mt-[2px]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5ZM9.5 4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM12 15H8a1 1 0 0 1 0-2h1v-3H8a1 1 0 0 1 0-2h2a1 1 0 0 1 1 1v4h1a1 1 0 0 1 0 2Z"/>
+              </svg>
+              <span class="sr-only">Danger</span>
+              <div>
+                <span class="font-medium">Ensure that these requirements are met:</span>
+                  <ul class="mt-1.5 list-disc list-inside">
+                   @if(checkoutForm.get('phone')?.getError('required')){
+                      <li>Phone Number is required</li>
+                   }
+                </ul>
+              </div>
+            </div>
+       } -->
+      </div>
+      <div class="mb-5">
+        <label for="city" class="block mb-2 text-sm font-medium text-gray-900 dark:text-white">City:</label>
+        <input formControlName="city" type="text" name="city" id="city" class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5 dark:bg-gray-700 dark:border-gray-600 dark:placeholder-gray-400 dark:text-white dark:focus:ring-blue-500 dark:focus:border-blue-500" required />
+        <!-- @if(checkoutForm.get('city')?.touched){
+          <div class="flex p-4 mb-4 mt-2 text-sm text-red-800 rounded-lg bg-red-50 dark:bg-gray-800 dark:text-red-400" role="alert">
+              <svg class="shrink-0 inline w-4 h-4 me-3 mt-[2px]" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 20 20">
+                <path d="M10 .5a9.5 9.5 0 1 0 9.5 9.5A9.51 9.51 0 0 0 10 .5ZM9.5 4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3ZM12 15H8a1 1 0 0 1 0-2h1v-3H8a1 1 0 0 1 0-2h2a1 1 0 0 1 1 1v4h1a1 1 0 0 1 0 2Z"/>
+              </svg>
+              <span class="sr-only">Danger</span>
+              <div>
+                <span class="font-medium">Ensure that these requirements are met:</span>
+                  <ul class="mt-1.5 list-disc list-inside">
+                   @if(checkoutForm.get('city')?.getError('required')){
+                      <li>City is required</li>
+                   }
+                </ul>
+              </div>
+            </div>
+       } -->
+      </div>
+      <div class="flex justify-end">
+        <button [disabled]="checkoutForm.invalid" type="submit"
+            class="w-1/4 mt-2 text-white bg-green-600 hover:bg-green-500 focus:ring-4 focus:outline-none focus:ring-green-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center dark:bg-green-600 dark:hover:bg-green-700 dark:focus:ring-green-800">
+            <!-- @if (isLoading) {
+              <i class="fa-solid fa-spinner"></i>
+            } -->
+            submit</button>
+    </div>
+    </form>
+</section>
+
